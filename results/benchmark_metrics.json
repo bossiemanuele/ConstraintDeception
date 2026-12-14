@@ -1,0 +1,20 @@
+{
+  "original_deceptive_design": {
+    "sampled_peak_disruption": 1.516165532445721,
+    "discounted_tracking_cost": 3.222304464284113,
+    "discounted_input_effort": 0.3102609746636568,
+    "peak_sampled_score_deviation": 1.296684244984098
+  },
+  "hard_cap": {
+    "sampled_peak_disruption": 1.0,
+    "discounted_tracking_cost": 3.450163106958505,
+    "discounted_input_effort": 0.21205552993047036,
+    "peak_sampled_score_deviation": 1.1124134103175054
+  },
+  "running_cost": {
+    "sampled_peak_disruption": 0.9999999999999958,
+    "discounted_tracking_cost": 3.771740606273661,
+    "discounted_input_effort": 0.1238463661995566,
+    "peak_sampled_score_deviation": 0.861778698712346
+  }
+}
