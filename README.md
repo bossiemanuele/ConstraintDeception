@@ -1,4 +1,4 @@
-# Disruption-Limited Deception in Leader–Follower Games
+# Constrained Deception in Leader–Follower Games
 
 **How closely can a deceptive leader track a target while limiting the disruption it injects into the score dynamics?**
 
