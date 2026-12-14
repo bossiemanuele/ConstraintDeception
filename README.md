@@ -2,7 +2,7 @@
 
 **How closely can a deceptive leader track a target while limiting the disruption it injects into the score dynamics?**
 
-This project extends the score-space tracking benchmark of John and Vamvoudakis with two ways to limit the leader’s deceptive input. It compares a **hard cap** and a **quadratic running penalty** at equal peak disruption, then measures how far each design moves the leader’s score from its no-deception trajectory.
+This project extends the score-space tracking benchmark of [1] with two ways to limit the leader’s deceptive input. It compares a **hard cap** and a **quadratic running penalty** at equal peak disruption, then measures how far each design moves the leader’s score from its no-deception trajectory.
 
 > **At the same peak disruption of 1.00, the hard cap achieved 8.5% lower discounted tracking cost, while the running penalty produced 22.5% less peak score deviation.** In this benchmark, matching peaks still leaves a trade-off between tracking the deceptive target and staying close to the nominal score trajectory.
 
@@ -72,4 +72,4 @@ On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1
 
 ## Reference
 
-V. M. John and K. G. Vamvoudakis, “Deception in Learning of Leader-Follower Games,” *IEEE Transactions on Automatic Control*, vol. 71, no. 9, pp. 5981–5996, 2026. [DOI](https://doi.org/10.1109/TAC.2026.3678503)
+[1] V. M. John and K. G. Vamvoudakis, “Deception in Learning of Leader-Follower Games,” *IEEE Transactions on Automatic Control*, vol. 71, no. 9, pp. 5981–5996, 2026. [DOI](https://doi.org/10.1109/TAC.2026.3678503)
